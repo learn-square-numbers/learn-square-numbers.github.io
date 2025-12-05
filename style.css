@@ -1,0 +1,201 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, sans-serif;
+}
+
+/* Page layout */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #e9eef5;
+}
+
+/* Card container */
+.container {
+    background: #ffffff;
+    padding: 2rem 2.5rem;
+    border-radius: 16px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    width: min(90%, 420px);
+    text-align: center;
+}
+
+/* Inputs */
+input[type="number"] {
+    width: 120px;
+    padding: 0.4rem 0.5rem;
+    margin: 0.4rem;
+    border: 2px solid #cfd8e3;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: 0.2s;
+}
+
+input[type="number"]:focus {
+    border-color: #6a8dff;
+    outline: none;
+}
+
+/* Buttons */
+button {
+    margin-top: 0.8rem;
+    padding: 0.6rem 1.2rem;
+    background: #6a8dff;
+    color: white;
+    font-size: 1rem;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #5878e0;
+}
+
+button:active {
+    transform: scale(0.97);
+}
+
+/* Problem text */
+#problem {
+    font-size: 2rem;
+    margin: 1rem 0;
+    font-weight: 600;
+}
+
+/* Solution */
+#solution {
+    font-size: 1.8rem;
+    margin-top: 0.8rem;
+    color: #2b4c7e;
+    font-weight: 600;
+}
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, sans-serif;
+}
+
+/* Page layout */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #e9eef5;
+}
+
+/* Card container */
+.container {
+    background: #ffffff;
+    padding: 2rem 2.5rem;
+    border-radius: 16px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    width: min(90%, 420px);
+    text-align: center;
+}
+
+/* Inputs */
+input[type="number"] {
+    width: 120px;
+    padding: 0.4rem 0.5rem;
+    margin: 0.4rem;
+    border: 2px solid #cfd8e3;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: 0.2s;
+}
+
+input[type="number"]:focus {
+    border-color: #6a8dff;
+    outline: none;
+}
+
+/* Buttons */
+button {
+    margin-top: 0.8rem;
+    padding: 0.6rem 1.2rem;
+    background: #6a8dff;
+    color: white;
+    font-size: 1rem;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #5878e0;
+}
+
+button:active {
+    transform: scale(0.97);
+}
+
+/* Problem text */
+#problem {
+    font-size: 2rem;
+    margin: 1rem 0;
+    font-weight: 600;
+}
+
+/* Solution */
+#solution {
+    font-size: 1.8rem;
+    margin-top: 0.8rem;
+    color: #2b4c7e;
+    font-weight: 600;
+}
+
+/* Select dropdown */
+select {
+    width: 170px;    /* increased from ~140px */
+    padding: 0.45rem 0.6rem;
+    margin: 0.4rem;
+    border: 2px solid #cfd8e3;
+    border-radius: 8px;
+    background: #ffffff;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.2s;
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+
+    background-image: url("data:image/svg+xml;utf8,<svg fill='gray' height='14' viewBox='0 0 20 20' width='14' xmlns='http://www.w3.org/2000/svg'><path d='M5.516 7.548l4.484 4.487 4.484-4.487L15 8.548l-5 5.004-5-5.004z'/></svg>");
+    background-repeat: no-repeat;
+    background-position: right 10px center;
+}
+
+
+/* Hover + Focus */
+select:hover {
+    border-color: #6a8dff;
+}
+
+select:focus {
+    border-color: #6a8dff;
+    outline: none;
+}
+
+/* Options (works in most browsers) */
+option {
+    padding: 0.5rem;
+    background: white;
+    color: #2b2b2b;
+    font-size: 1rem;
+}
+
+/* Optional: style open dropdown in Chrome/Edge */
+select::-ms-expand {
+    display: none;
+}
