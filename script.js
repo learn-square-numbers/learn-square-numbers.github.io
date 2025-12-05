@@ -29,9 +29,11 @@ document.addEventListener("keydown", e => {
 
 function createProblem() {
     let newNum;
+    let iteration = 0
     do {
         newNum = Math.floor(Math.random() * (max.value - min.value + 1)) + Number(min.value);
-    } while (newNum === number);
+        iteration++
+    } while (newNum === number && iteration < 10);
 
     if (square_root_s.value == "true") {
         square_root = true
